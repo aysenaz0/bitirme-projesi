@@ -1,0 +1,28 @@
+# Firebase configuration files
+.firebaserc
+.firebase/
+firebase.json
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+**/macos/Runner/GoogleService-Info.plist
+**/lib/firebase_options.dart
+
+# Secrets & local machine configs
+.env
+.env.*
+*.jks
+*.keystore
+**/android/key.properties
+**/android/local.properties
+
+# Flutter / Dart build artifacts
+**/.dart_tool/
+**/build/
+**/.flutter-plugins-dependencies
+**/flutter/ephemeral/
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
